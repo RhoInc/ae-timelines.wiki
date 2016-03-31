@@ -4,10 +4,10 @@ se-ae-timelines is a javascript library built using [Webcharts](https://github.c
 #Typical Usage
 A typical chart created with se-ae-timelines looks like this when it is first loaded: 
 
-![Summary View](/img/summary.png)
+![Summary View](https://github.com/RhoInc/se-ae-timelines/wiki/img/summary.png)
 
 Clicking on an individual participant id (a label on the y-axis) opens a participant view like this: 
-![Detail View](/img/details.png)
+![Detail View](https://github.com/RhoInc/se-ae-timelines/wiki/img/detail.png)
 
 The code to initialize the chart looks like this: 
 
