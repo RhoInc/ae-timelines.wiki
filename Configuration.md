@@ -66,51 +66,37 @@ A data column defining whether the adverse event was related to treatment - used
 
 #Webcharts Settings 
 
-The following webcharts settings are provided by default, but can be overwritten by the user when initializing the chart. 
+The following webcharts settings are provided by default, but can be overwritten by the user when initializing the chart. Additional documentation for each setting is available in the [webcharts wiki](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration) 
 
-##x:{
-"label":null,
-"type":"linear",
-"column":'wc_value'
-},
-
-##y:{
-"label": '', 
-"sort":"earliest",
-"type":"ordinal",
-"column":"USUBJID", 
-"behavior": 'flex'
-},
-
-##"margin": {"top": 50},
-
-## "legend":{
-"mark":"circle", 
-"label": 'Severity'
-},
-## "marks":[
-{
-"type":"line",
-"per":["USUBJID", "AESEQ"], 
-"attributes":{'stroke-width': 5, 'stroke-opacity': .8 },
-"tooltip": 'System Organ Class: [AEBODSYS]\nPreferred Term: [AETERM]\nStart Day: [ASTDY]\nStop Day: [AENDY]'
-},
-{
-"type":"circle",
-"per":["USUBJID", "AESEQ", "wc_value"], 
-"tooltip": 'System Organ Class: [AEBODSYS]\nPreferred Term: [AETERM]\nStart Day: [ASTDY]\nStop Day: [AENDY]'
-}
-],
-##"color_by": "AESEV",
-##"colors": ['#66bd63', '#fdae61', '#d73027', '#6e016b'],
-##"date_format":"%m/%d/%y",
-##"resizable":true,
-##"max_width":1000,
-##"y_behavior": 'flex',
-##"gridlines":"y",
-##"no_text_size":false,
-##"range_band":15,
-
+| Parameter           | default                                                                                           | details                                                                                                    |
+|---------------------|---------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------|
+| x.label             | null                                                                                              |                                                                                                            |
+| x.type              | 'linear'                                                                                          |                                                                                                            |
+| x.column            | 'wc_value'                                                                                        | wc_value is created in the 'init' callback using the `lengthenRaw()` utility function                      |
+| y.label             | null                                                                                              |                                                                                                            |
+| y.sort              | 'earliest'                                                                                        |                                                                                                            |
+| y.type              | 'ordinal'                                                                                         |                                                                                                            |
+| y.column            | 'USUBJID'                                                                                         |                                                                                                            |
+| y.behavior          | 'flex'                                                                                            |                                                                                                            |
+| margin              | {"top":50}                                                                                        |                                                                                                            |
+| legend.mark         | "circle"                                                                                          |                                                                                                            |
+| legend.label        | "severity"                                                                                        |                                                                                                            |
+| marks[0].type       | "line"                                                                                            | There are 2 sets of marks for each AE: a line (showing duration) and circles (showing start and stop date) |
+| marks[0].per        | ["USUBJID","AESEQ"]                                                                               | One line per unique AE                                                                                     |
+| marks[0].attributes | {   'stroke-width': 5,   'stroke-opacity': .8  }                                                  |                                                                                                            |
+| marks[0].tooltip    | 'System Organ Class: [AEBODSYS]\nPreferred Term: [AETERM]\nStart Day: [ASTDY]\nStop Day: [AENDY]' |                                                                                                            |
+| marks[1].type       | "circle"                                                                                          |                                                                                                            |
+| marks[1].per        | ["USUBJID", "AESEQ", "wc_value"]                                                                  | One line per endpoint per unique AE                                                                        |
+| marks[1].tooltip    | 'System Organ Class: [AEBODSYS]\nPreferred Term: [AETERM]\nStart Day: [ASTDY]\nStop Day: [AENDY]' |                                                                                                            |
+| color_by            | 'AESEV'                                                                                           | All marks are colored by AE severity                                                                       |
+| colors              | ['#66bd63', '#fdae61', '#d73027', '#6e016b']                                                      | [Red, Orange, Yellow, Green]                                                                               |
+| date_format         | "%m/%d/%y"                                                                                        |                                                                                                            |
+| resizable           | true                                                                                              |                                                                                                            |
+| max_width           | 1000                                                                                              |                                                                                                            |
+| y_behavior          | 'flex'                                                                                            |                                                                                                            |
+| gridlines           | "y"                                                                                               |                                                                                                            |
+| no_text_size        | false                                                                                             |                                                                                                            |
+| range_band          | 15                                                                                                |                                                                                                            |
 
 # Controls
 Default controls. Additional controls can be added by ... 
