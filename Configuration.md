@@ -99,12 +99,14 @@ The following webcharts settings are provided by default, but can be overwritten
 | range_band          | 15                                                                                                |                                                                                                            |
 
 # Controls
-Default controls. Additional controls can be added by ... 
+Default controls. Additional controls can be added by the user. 
 
 
-##    {label: "Severity", type: "subsetter", value_col: "AESEV", multiple: true},
-##   {label: "AEBODSYS", type: "subsetter", value_col: "AEBODSYS"},
-##    {label: "Subject ID", type: "subsetter", value_col: "USUBJID"},
-##    {label: "Related to Treatment", type: "subsetter", value_col: "AEREL"},
-##   {label: "Sort Ptcpts", type: "dropdown", option: "y.sort", values: ["earliest", "alphabetical-descending"], require: true}
+| Control Type | Column/Setting       | Control Object                                                                                                             |
+|--------------|----------------------|----------------------------------------------------------------------------------------------------------------------------|
+| Setting      | y.sort               | {label: "Sort Ptcpts", type: "dropdown", option: "y.sort", values: ["earliest", "alphabetical-descending"], require: true} |
+| Filter       | AEBODSYS             | {label: "AEBODSYS", type: "subsetter", value_col: "AEBODSYS"}                                                              |
+| Filter       | Subject ID           | {label: "Subject ID", type: "subsetter", value_col: "USUBJID"}                                                             |
+| Filter       | Related to Treatment | {label: "Related to Treatment", type: "subsetter", value_col: "AEREL"}                                                     |
+| Filter       | Severity             | {label: "Severity", type: "subsetter", value_col: "AESEV", multiple: true}                                                 |
 
