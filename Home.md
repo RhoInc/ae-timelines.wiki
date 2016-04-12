@@ -1,5 +1,5 @@
 #Overview
-se-ae-timelines is a javascript library built using [Webcharts](https://github.com/RhoInc/Webcharts) that creates an interactive timeline showing when participants had Adverse Events in Clinical trials. The chart uses the [AdAM Adverse Event](http://www.cdisc.org/system/files/all/standard_category/application/pdf/adam_ae_final_v1.pdf) data standard by default, but can be customized to use any data set that is one record per adverse event. Full details about chart configuration are [here](/Configuration).
+se-ae-timelines is a javascript library built using [Webcharts](https://github.com/RhoInc/Webcharts) that creates an interactive timeline showing when participants had Adverse Events in Clinical trials. The chart uses the [AdAM Adverse Event](http://www.cdisc.org/system/files/all/standard_category/application/pdf/adam_ae_final_v1.pdf) data standard by default, but can be customized to use any data set that is one record per adverse event. Full details about chart configuration are [here](Configuration).
 
 #Typical Usage
 A typical chart created with se-ae-timelines looks like this when it is first loaded: 
