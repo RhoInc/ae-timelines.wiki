@@ -1,14 +1,68 @@
 # Custom Settings
-The following custom settings (not included in webcharts) have been added to the AE timeline chart. These settings serve as default data mappings from the AdAM Adverse Event data standard to webcharts configuration, but can be overwritten by the user when initializing a chart. 
+The following custom settings and not included in webcharts, but have been added to the AE timeline chart to facilitate data mapping and other custom behavior. Default values are provided to map data from the AdAM Adverse Event data standard to the webcharts configuration object. These defaults can be overwritten  to use other data standards by the user when initializing a chart.
 
-## id_col: 'USUBJID',
-##seq_col: 'AESEQ',
-##soc_col: 'AEBODSYS',
-##term_col: 'AETERM',
-##stdy_col: 'ASTDY',
-##endy_col: 'AENDY',
-##sev_col: 'AESEV',
-##rel_col: 'AEREL',
+## id_col 
+`string` _required_
+
+A data column providing a unique participant identifier. Rows are grouped by ID in the summary view, and a summary of all values for an ID is provided in the details view. 
+
+**default:** 'USUBJID'
+
+##seq_col
+
+`string` _required_
+
+A data column providing a unique identifier for each adverse event. 
+
+**default:** 'AESEQ'
+
+##soc_col
+
+`string` _required_
+
+A data column defining the system organ class for the adverse event - used as the data source for an interactive filter and shown in the listing on the details view.
+
+**default:** 'AEBODSYS'
+
+##term_col
+
+`string` _required_
+
+A data column defining the preferred term for the adverse event - shown in the listing on the details view.
+
+**default:** 'AETERM'
+
+##stdy_col
+
+`text` _required_
+
+A data column defining the start date for the adverse event.
+
+**default:**  'ASTDY' (in the %m/%d/%y format)
+
+##endy_col
+
+`text` _required_
+
+A data column defining the end date for the adverse event.
+
+**default:**  'AENDY' (in the %m/%d/%y format)
+
+##sev_col
+
+`string` _required_
+
+A data column defining the severity of the adverse event - used as the data source for an interactive filter.
+
+**default:** 'AESEV'
+
+##rel_col
+
+`string` _required_
+
+A data column defining whether the adverse event was related to treatment - used as the data source for an interactive filter.
+
+**default:** 'AEREL'
 
 #Webcharts Settings 
 
