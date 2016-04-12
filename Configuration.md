@@ -1,4 +1,4 @@
-# Custom Settings
+# Overview Chart - Custom Settings
 The following custom settings and not included in webcharts, but have been added to the AE timeline chart to facilitate data mapping and other custom behavior. Default values are provided to map data from the AdAM Adverse Event data standard to the webcharts configuration object. These defaults can be overwritten  to use other data standards by the user when initializing a chart.
 
 ## id_col 
@@ -64,7 +64,7 @@ A data column defining whether the adverse event was related to treatment - used
 
 **default:** 'AEREL'
 
-#Webcharts Settings 
+#Overview Chart - Webcharts Settings 
 
 The following webcharts settings are provided by default, but can be overwritten by the user when initializing the chart. Additional documentation for each setting is available in the [webcharts wiki](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration) 
 
@@ -98,7 +98,7 @@ The following webcharts settings are provided by default, but can be overwritten
 | no_text_size        | false                                                                                             |                                                                                                            |
 | range_band          | 15                                                                                                |                                                                                                            |
 
-# Controls
+# Overview Chart - Controls
 Default controls. Additional controls can be added by the user. 
 
 
@@ -110,3 +110,31 @@ Default controls. Additional controls can be added by the user.
 | Filter       | Related to Treatment | {label: "Related to Treatment", type: "subsetter", value_col: "AEREL"}                                                     |
 | Filter       | Severity             | {label: "Severity", type: "subsetter", value_col: "AESEV", multiple: true}                                                 |
 
+# Details Chart - Settings
+
+The timeline created in the details view is a standard webchart, with settings as follows. 
+
+| Parameter           | default                                               | details |
+|---------------------|-------------------------------------------------------|---------|
+| x.label             | ''                                                    |         |
+| x.type              | 'linear'                                              |         |
+| x.column            | 'wc_value'                                            |         |
+| y.label             | ''                                                    |         |
+| y.sort              | 'alphabetical-descending'                             |         |
+| y.type              | 'ordinal'                                             |         |
+| y.column            | 'AESEQ'                                               |         |
+| marks[0].type       | 'line'                                                |         |
+| marks[0].per        | ["AESEQ"]                                             |         |
+| marks[0].attributes | attributes:{'stroke-width': 5, 'stroke-opacity': .8 } |         |
+| marks[1].type       | 'circle'                                              |         |
+| marks[1].per        | [ "AESEQ", "wc_value"]                                |         |
+| color_by            | "AESEV"                                               |         |
+| colors              | ['#66bd63', '#fdae61', '#d73027', '#6e016b']          |         |
+| legend.mark         | 'circle'                                              |         |
+| legend.label        | 'severity'                                            |         |
+| legend.date_format  | '%d%b%Y:%X'                                           |         |
+| transitions         | false                                                 |         |
+| max_width           | 1000                                                  |         |
+| gridlines           | "y"                                                   |         |
+| no_text_size        | false                                                 |         |
+| range_band          | 28                                                    |         |
