@@ -12,17 +12,18 @@ Adverse event timelines are initialized using json data files matching the forma
 | Severity                 | Adverse event severity                            | sev_col           | AESEV    | Y         |
 | Relatedness to treatment | Adverse event relatedness to treatment            | rel_col           | AEREL    | Y         |
 
-# Overview Chart - Custom Settings
+# Chart Settings
+## Overview Chart - Custom Settings
 The following custom settings and not included in webcharts, but have been added to the AE timeline chart to facilitate data mapping and other custom behavior. Default values are provided to map data from the AdAM Adverse Event data standard to the webcharts configuration object. These defaults can be overwritten  to use other data standards by the user when initializing a chart.
 
-## id_col 
+### id_col 
 `string` _required_
 
 A data column providing a unique participant identifier. Rows are grouped by ID in the summary view, and a summary of all values for an ID is provided in the details view. 
 
 **default:** 'USUBJID'
 
-##seq_col
+###seq_col
 
 `string` _required_
 
@@ -30,7 +31,7 @@ A data column providing a unique identifier for each adverse event.
 
 **default:** 'AESEQ'
 
-##soc_col
+###soc_col
 
 `string` _required_
 
@@ -38,7 +39,7 @@ A data column defining the system organ class for the adverse event - used as th
 
 **default:** 'AEBODSYS'
 
-##term_col
+###term_col
 
 `string` _required_
 
@@ -46,7 +47,7 @@ A data column defining the preferred term for the adverse event - shown in the l
 
 **default:** 'AETERM'
 
-##stdy_col
+###stdy_col
 
 `text` _required_
 
@@ -54,7 +55,7 @@ A data column defining the start date for the adverse event.
 
 **default:**  'ASTDY' (in the %m/%d/%y format)
 
-##endy_col
+###endy_col
 
 `text` _required_
 
@@ -62,7 +63,7 @@ A data column defining the end date for the adverse event.
 
 **default:**  'AENDY' (in the %m/%d/%y format)
 
-##sev_col
+###sev_col
 
 `string` _required_
 
@@ -70,7 +71,7 @@ A data column defining the severity of the adverse event - used as the data sour
 
 **default:** 'AESEV'
 
-##rel_col
+###rel_col
 
 `string` _required_
 
@@ -78,7 +79,7 @@ A data column defining whether the adverse event was related to treatment - used
 
 **default:** 'AEREL'
 
-#Overview Chart - Webcharts Settings 
+## Overview Chart - Webcharts Settings 
 
 The following webcharts settings are provided by default, but can be overwritten by the user when initializing the chart. Additional documentation for each setting is available in the [webcharts wiki](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration) 
 
@@ -112,7 +113,7 @@ The following webcharts settings are provided by default, but can be overwritten
 | no_text_size        | false                                                                                             |                                                                                                            |
 | range_band          | 15                                                                                                |                                                                                                            |
 
-# Overview Chart - Controls
+## Overview Chart - Controls
 Default controls. Additional controls can be added by the user. 
 
 
@@ -124,7 +125,7 @@ Default controls. Additional controls can be added by the user.
 | Filter       | Related to Treatment | {label: "Related to Treatment", type: "subsetter", value_col: "AEREL"}                                                     |
 | Filter       | Severity             | {label: "Severity", type: "subsetter", value_col: "AESEV", multiple: true}                                                 |
 
-# Details Chart - Settings
+## Details Chart - Settings
 
 The timeline created in the details view is a standard webchart, with settings as follows. 
 
