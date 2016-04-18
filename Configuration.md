@@ -69,13 +69,13 @@ The timeline created in the details view is a standard webchart, with settings a
 | y.label             | ''                                                    |         |
 | y.sort              | 'alphabetical-descending'                             |         |
 | y.type              | 'ordinal'                                             |         |
-| y.column            | 'AESEQ'                                               |         |
+| y.column            | _See Details_                                         |Synced to current value of `settings.seq_col |
 | marks[0].type       | 'line'                                                |         |
-| marks[0].per        | ["AESEQ"]                                             |         |
+| marks[0].per        | _See details_                                           | Synced to current value of `[settings.seq_col]` |
 | marks[0].attributes | attributes:{'stroke-width': 5, 'stroke-opacity': .8 } |         |
 | marks[1].type       | 'circle'                                              |         |
-| marks[1].per        | [ "AESEQ", "wc_value"]                                |         |
-| color_by            | "AESEV"                                               |         |
+| marks[1].per        | _See details_                                           | Synced to current value of `[settings.seq_col, wc_value]` |
+| color_by            | _See details_                                               |Synced to current value of `settings.sev_col`         |
 | colors              | ['#66bd63', '#fdae61', '#d73027', '#6e016b']          |         |
 | legend.mark         | 'circle'                                              |         |
 | legend.label        | 'severity'                                            |         |
