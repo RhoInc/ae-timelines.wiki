@@ -46,16 +46,16 @@ The following webcharts settings are provided by default, but can be overwritten
 | no_text_size        | false                                                                                                                                |                                                                                                                    |
 | range_band          | 15                                                                                                                                   |                                                                                                                    |
 ## Overview Chart - Controls
-Default controls. Additional controls can be added by the user. 
+Default controls. The filters are automatically populated using the custom data mappings defined above. 
 
 
 | Control Type | Column/Setting       | Control Object                                                                                                             |
 |--------------|----------------------|----------------------------------------------------------------------------------------------------------------------------|
 | Setting      | y.sort               | {label: "Sort Ptcpts", type: "dropdown", option: "y.sort", values: ["earliest", "alphabetical-descending"], require: true} |
-| Filter       | AEBODSYS             | {label: "AEBODSYS", type: "subsetter", value_col: "AEBODSYS"}                                                              |
-| Filter       | Subject ID           | {label: "Subject ID", type: "subsetter", value_col: "USUBJID"}                                                             |
-| Filter       | Related to Treatment | {label: "Related to Treatment", type: "subsetter", value_col: "AEREL"}                                                     |
-| Filter       | Severity             | {label: "Severity", type: "subsetter", value_col: "AESEV", multiple: true}                                                 |
+| Filter       | `settings.sev_col`             | {label: "AEBODSYS", type: "subsetter"}                                                              |
+| Filter       | `settings.id_col`           | {label: "Subject ID", type: "subsetter"}                                                             |
+| Filter       | `settings.rel_col` | {label: "Related to Treatment", type: "subsetter"}                                                     |
+| Filter       | `settings.sev_col`            | {label: "Severity", type: "subsetter",  multiple: true}                                                 |
 
 ## Details Chart - Settings
 
