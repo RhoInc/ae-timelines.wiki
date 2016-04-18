@@ -11,5 +11,3 @@ Adverse event timelines are initialized using json data files matching the forma
 | End Day                  | Study day of adverse event end(integer)           | endy_col          | AENDY    | Y         |
 | Severity                 | Adverse event severity                            | sev_col           | AESEV    | Y         |
 | Relatedness to treatment | Adverse event relatedness to treatment            | rel_col           | AEREL    | Y         |
-
-                                         |         |
