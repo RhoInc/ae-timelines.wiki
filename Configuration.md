@@ -16,7 +16,7 @@ Several custom settings that are not available in the base Webcharts library hav
 
 The following Webcharts settings are provided by default, but can be overwritten by the user when initializing the chart. Additional documentation for each setting is available in the [Webcharts wiki](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration) 
 
-| Parameter           | default                                                                                                                              | details                                                                                                            |
+| Parameter           | Default                                                                                                                              | Details                                                                                                            |
 |---------------------|--------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|
 | x.label             | null                                                                                                                                 |                                                                                                                    |
 | x.type              | 'linear'                                                                                                                             |                                                                                                                    |
@@ -61,7 +61,7 @@ Default controls. The filters are automatically populated using the custom data 
 
 The timeline created in the details view is a standard webchart, with settings as follows. 
 
-| Parameter           | default                                               | details |
+| Parameter           | Default                                               | Details |
 |---------------------|-------------------------------------------------------|---------|
 | x.label             | ''                                                    |         |
 | x.type              | 'linear'                                              |         |
