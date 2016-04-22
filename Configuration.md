@@ -2,7 +2,7 @@
 ## Overview Chart - Custom Data Mappings
 Several custom settings that are not available in the base Webcharts library have been added to the AE timeline chart to facilitate data mapping. Default values are provided to map data from the AdAM Adverse Event data standard to the Webcharts configuration object. The defaults can be overwritten to use other data standards by the user when initializing a chart.
 
-| settings variable | Variable                 | Description                                       | default  | required? |
+| settings variable | Variable                 | Description                                       | Default  | Required? |
 |-------------------|--------------------------|---------------------------------------------------|----------|-----------|
 | id_col            | Participant ID           | Unique participant identifier                     | USUBJID  | Y         |
 | seq_col           | Adverse Event ID         | Unique sequence identifier for each adverse event | AESEQ    | Y         |
