@@ -1,6 +1,6 @@
 # Chart Settings
 ## Overview Chart - Custom Data Mappings
-Several custom settings that are not available in the base Webcharts library have been added to the AE timeline chart to facilitate data mapping. Default values are provided to map data from the AdAM Adverse Event data standard to the webcharts configuration object. The defaults can be overwritten to use other data standards by the user when initializing a chart.
+Several custom settings that are not available in the base Webcharts library have been added to the AE timeline chart to facilitate data mapping. Default values are provided to map data from the AdAM Adverse Event data standard to the Webcharts configuration object. The defaults can be overwritten to use other data standards by the user when initializing a chart.
 
 | settings variable | Variable                 | Description                                       | default  | required? |
 |-------------------|--------------------------|---------------------------------------------------|----------|-----------|
@@ -14,7 +14,7 @@ Several custom settings that are not available in the base Webcharts library hav
 | rel_col           | Relatedness to treatment | Adverse event relatedness to treatment            | AEREL    | Y         |
 ## Overview Chart - Webcharts Settings 
 
-The following webcharts settings are provided by default, but can be overwritten by the user when initializing the chart. Additional documentation for each setting is available in the [webcharts wiki](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration) 
+The following Webcharts settings are provided by default, but can be overwritten by the user when initializing the chart. Additional documentation for each setting is available in the [Webcharts wiki](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration) 
 
 | Parameter           | default                                                                                                                              | details                                                                                                            |
 |---------------------|--------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|
