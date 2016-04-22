@@ -1,5 +1,5 @@
 ## aeTimeline(element, settings)
-A factory to create a custom [webChart chart](https://github.com/RhoInc/Webcharts/wiki/Chart) objects.
+A factory to create custom [Webchart chart](https://github.com/RhoInc/Webcharts/wiki/Chart) objects.
 
 **returns:** [`chart`](https://github.com/RhoInc/Webcharts/wiki/Chart)
 
