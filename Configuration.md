@@ -11,7 +11,7 @@ Several custom settings that are not available in the base Webcharts library hav
 | stdy_col          | Start Day                | Study day of adverse event start (integer)        | ASTDY    | Y         |
 | endy_col          | End Day                  | Study day of adverse event end(integer)           | AENDY    | Y         |
 | sev_col           | Severity                 | Adverse event severity                            | AESEV    | Y         |
-| rel_col           | Relatedness to treatment | Adverse event relatedness to treatment            | AEREL    | Y         |
+| rel_col           | Relatedness to Treatment | Adverse event relatedness to treatment            | AEREL    | Y         |
 ## Overview Chart - Webcharts Settings 
 
 The following Webcharts settings are provided by default, but can be overwritten by the user when initializing the chart. Additional documentation for each setting is available in the [Webcharts wiki](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration) 
