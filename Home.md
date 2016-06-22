@@ -37,4 +37,4 @@ Click [here](https://bl.ocks.org/jwildfire/raw/9865b8e7761f28a8a1557622d93ffbde/
 #Examples
 
 - [Timeline using Sample Data](https://bl.ocks.org/jwildfire/raw/9865b8e7761f28a8a1557622d93ffbde/)
-- [Timeline for ChartFoundry using React.js](https://bl.ocks.org/nbryant/3bb9757b91b34e770dcbea0a71513de3/)
+- [Timeline for ChartFoundry using React.js](https://bl.ocks.org/jwildfire/72a571f9296d188e16543c6484a4d76d)
