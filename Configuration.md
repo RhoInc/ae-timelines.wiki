@@ -13,7 +13,6 @@ Several custom settings that are not available in the base Webcharts library hav
 | sev_col           | Severity                 | Adverse event severity                            | AESEV    | Y         |
 | rel_col           | Relatedness to Treatment | Adverse event relatedness to treatment            | AEREL    | Y         |
 | filter_cols       | Filter variables (Array) | Array of Filter columns                           | [SITE_ID]| Y         |
-| filter_labels     | Filter labels (Array)    | Array of labels for filter columns                | ["Site"] | Y         |
 | details_cols      | Cols shown in detail table | Array of columns to add to filter table (all columns above shown by default|  [null]    | Y         |
 
 ## Overview Chart - Webcharts Settings 
