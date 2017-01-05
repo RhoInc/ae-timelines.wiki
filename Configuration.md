@@ -12,8 +12,10 @@ Several custom settings that are not available in the base Webcharts library hav
 | stdy_col          | Start Day                | Study day of adverse event start (integer)        | ASTDY    | Y         |
 | endy_col          | End Day                  | Study day of adverse event end (integer)          | AENDY    | Y         |
 | sev_col           | Severity                 | Adverse event severity                            | AESEV    | Y         |
-| filters           | Filter variables (Array of objects) | Array of Filter columns                | [null]   | Y         |
+| filters           | Filter variables (Array of objects)* | Array of Filter columns                | [null]   | Y         |
 | details_cols      | Cols shown in detail table | Array of columns to add to details table (all columns above shown by default)|  [null]    | Y         |
+
+* - Each filter objects in the array expects a `value_col` and a `label` like so `{value_col: "race_var", label: 'Race'}`
 
 ## Overview Chart - Webcharts Settings 
 
