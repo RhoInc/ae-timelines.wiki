@@ -6,14 +6,14 @@ Several custom settings that are not available in the base Webcharts library hav
 |-------------------|--------------------------|---------------------------------------------------|----------|-----------|
 | id_col            | Participant ID           | Unique participant identifier                     | USUBJID  | Y         |
 | seq_col           | Adverse Event ID         | Unique sequence identifier for each adverse event | AESEQ    | Y         |
-|                   | Serious Event            |                                                   | AESER    | Y         |
+| ser_col           | Serious Event            |                                                   | AESER    | Y         |
 | soc_col           | System Organ Class       | High level classification by system organ class   | AEBODSYS | N         |
 | term_col          | Reported Term            | Low level classification by reported  term        | AETERM   | Y         |
 | stdy_col          | Start Day                | Study day of adverse event start (integer)        | ASTDY    | Y         |
 | endy_col          | End Day                  | Study day of adverse event end (integer)          | AENDY    | Y         |
 | sev_col           | Severity                 | Adverse event severity                            | AESEV    | Y         |
-| filter_cols       | Filter variables (Array) | Array of Filter columns                           | [null]| Y         |
-| details_cols      | Cols shown in detail table | Array of columns to add to filter table (all columns above shown by default|  [null]    | Y         |
+| filters           | Filter variables (Array of objects) | Array of Filter columns                | [null]   | Y         |
+| details_cols      | Cols shown in detail table | Array of columns to add to details table (all columns above shown by default)|  [null]    | Y         |
 
 ## Overview Chart - Webcharts Settings 
 
