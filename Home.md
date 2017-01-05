@@ -38,7 +38,7 @@ var settings = {
 var div = 'body';
 var dataFile = 'ae_explorer.csv';
 d3.csv(dataFile, function (data){
-  var plot = aeTimelines(div, {}).init(data);
+  var plot = aeTimelines(div, settings).init(data);
 });
 ```
 
