@@ -2,20 +2,26 @@
 ## Overview Chart - Custom Data Mappings
 Several custom settings that are not available in the base Webcharts library have been added to the AE timeline chart to facilitate data mapping. Default values are provided to map data from the AdAM Adverse Event data standard to the Webcharts configuration object. The defaults can be overwritten to use other data standards by the user when initializing a chart.
 
-| settings variable | Variable                 | Description                                       | Default  | Required? |
-|-------------------|--------------------------|---------------------------------------------------|----------|-----------|
-| id_col            | Participant ID           | Unique participant identifier                     | USUBJID  | Y         |
-| seq_col           | Adverse Event ID         | Unique sequence identifier for each adverse event | AESEQ    | Y         |
-| ser_col           | Serious Event            |                                                   | AESER    | Y         |
-| soc_col           | System Organ Class       | High level classification by system organ class   | AEBODSYS | N         |
-| term_col          | Reported Term            | Low level classification by reported  term        | AETERM   | Y         |
-| stdy_col          | Start Day                | Study day of adverse event start (integer)        | ASTDY    | Y         |
-| endy_col          | End Day                  | Study day of adverse event end (integer)          | AENDY    | Y         |
-| sev_col           | Severity                 | Adverse event severity                            | AESEV    | Y         |
-| filters           | Filter variables (Array of objects)* | Array of Filter columns                | [null]   | Y         |
-| details_cols      | Cols shown in detail table | Array of columns to add to details table (all columns above shown by default)|  [null]    | Y         |
-
-* - Each filter objects in the array expects a `value_col` and a `label` like so `{value_col: "race_var", label: 'Race'}`
+| settings variable      | Description                                       | Default                                  | Required? |
+|------------------------|---------------------------------------------------|------------------------------------------|-----------|
+| id_col                 | Unique subject identifier                         | USUBJID                                  | Y         |
+| seq_col                | Unique sequence identifier for each adverse event | AESEQ                                    | Y         |
+| stdy_col               | Study day of adverse event start (integer)        | ASTDY                                    | Y         |
+| endy_col               | Study day of adverse event end (integer)          | AENDY                                    | Y         |
+| term_col               | Reported term                                     | AETERM                                   | Y         |
+| color                  | Mark coloring settings                            | object                                   | Y         |
+| - color.value_col      | Column                                            | AESEV                                    | Y         |
+| - color.label          | Legend label                                      | Severity/Intensity                       | Y         |
+| - color.values         | Legend order                                      | ['MILD','MODERATE','SEVERE']             | N         |
+| highlight              | Mark highlighting settings                        | object                                   | N         |
+| - highlight.value_col  | Flag column                                       | AESER                                    | Y*        |
+| - highlight.label      | Highlighting legend item label                    | Serious Event                            | Y*        |
+| - highlight.value      | Column flag value                                 | Y                                        | Y*        |
+| - highlight.detail_col | Detail column                                     | Y                                        | N         |
+| filters                | Filters (array of objects)                        | {value_col: 'value_col', label: 'label'} | N         |
+| details                | Details (array of objects)                        | {value_col: 'value_col', label: 'label'} | N         |
+| custom_marks           | Custom Webcharts marks                            | none                                     | N         |
+* Required if `highlight` object is specified
 
 ## Overview Chart - Webcharts Settings 
 
