@@ -1,27 +1,28 @@
 # Chart Settings
 ## Overview Chart - Custom Data Mappings
-Several custom settings that are not available in the base Webcharts library have been added to the AE timeline chart to facilitate data mapping. Default values are provided to map data from the AdAM Adverse Event data standard to the Webcharts configuration object. The defaults can be overwritten to use other data standards by the user when initializing a chart.
+Several custom settings that are not available in the base Webcharts library have been added to the AE timelines chart to facilitate data mapping. Default values are provided to map data from the ADaM Adverse Event data standard to the Webcharts configuration object. The defaults can be overwritten to use other data standards by the user when initializing a chart.
 
-| settings variable      | Description                                       | Default                                  | Required? |
-|------------------------|---------------------------------------------------|------------------------------------------|-----------|
-| id_col                 | Unique subject identifier                         | USUBJID                                  | Y         |
-| seq_col                | Unique sequence identifier for each adverse event | AESEQ                                    | Y         |
-| stdy_col               | Study day of adverse event start (integer)        | ASTDY                                    | Y         |
-| endy_col               | Study day of adverse event end (integer)          | AENDY                                    | Y         |
-| term_col               | Reported term                                     | AETERM                                   | Y         |
-| color                  | Mark coloring settings                            | object                                   | Y         |
-| - color.value_col      | Column                                            | AESEV                                    | Y         |
-| - color.label          | Legend label                                      | Severity/Intensity                       | Y         |
-| - color.values         | Legend order                                      | ['MILD','MODERATE','SEVERE']             | N         |
-| highlight              | Mark highlighting settings                        | object                                   | N         |
-| - highlight.value_col  | Flag column                                       | AESER                                    | Y*        |
-| - highlight.label      | Highlighting legend item label                    | Serious Event                            | Y*        |
-| - highlight.value      | Column flag value                                 | Y                                        | Y*        |
-| - highlight.detail_col | Detail column                                     | Y                                        | N         |
-| filters                | Filters (array of objects)                        | {value_col: 'value_col', label: 'label'} | N         |
-| details                | Details (array of objects)                        | {value_col: 'value_col', label: 'label'} | N         |
-| custom_marks           | Custom Webcharts marks                            | none                                     | N         |
-* Required if `highlight` object is specified
+| setting       | sub-setting   | Description                           | Default                                   | Required? |
+|---------------|---------------|---------------------------------------|-------------------------------------------|-----------|
+| id_col        |               | Unique subject identifier             | USUBJID                                   | Y         |
+| seq_col       |               | Adverse event sequence number         | AESEQ                                     | Y         |
+| stdy_col      |               | Study day of adverse event start      | ASTDY                                     | Y         |
+| endy_col      |               | Study day of adverse event end        | AENDY                                     | Y         |
+| term_col      |               | Reported term                         | AETERM                                    | Y         |
+| color         |               | Mark coloring settings                | object                                    | Y         |
+| color         | value_col     | Column                                | AESEV                                     | Y         |
+| color         | label         | Legend label                          | 'Severity/Intensity'                      | Y         |
+| color         | values        | Legend order                          | ['MILD','MODERATE','SEVERE']              | N         |
+| highlight     |               | Mark highlighting settings            | object                                    | N         |
+| highlight     | value_col     | Flag column                           | AESER                                     | Y-*       |
+| highlight     | label         | Flag column label                     | 'Serious Event'                           | Y-*       |
+| highlight     | value         | Flag column value                     | Y                                         | Y-*       |
+| highlight     | detail_col    | Detail column                         | No default                                | N         |
+| filters       |               | Filters (array of objects-**)          | AESER, AESEV, USUBJID                     | N         |
+| details       |               | Details (array of objects-**)          | AESEQ, ASTDY, AENDY, AETERM, AESEV, AESER | N         |
+| custom_marks  |               | Webcharts marks (array of objects)    | No default                                | N         |
+-* Required if `highlight` object is specified.
+-** Objects have two properties: `{value_col: '<column name>', label: '<column label>'}`.
 
 ## Overview Chart - Webcharts Settings 
 
@@ -38,7 +39,7 @@ The following Webcharts settings are provided by default, but can be overwritten
 | y.column            | _See details_                                                                                                                        | Synced to current value of `settings.id_col`                                                                       |
 | y.behavior          | 'flex'                                                                                                                               |                                                                                                                    |
 | margin              | {"top":50}                                                                                                                           |                                                                                                                    |
-| legend.mark         | "circle"                                                                                                                             |                                                                                                                    |
+| legend.mark         | "line"                                                                                                                             |                                                                                                                    |
 | legend.label        | "severity"                                                                                                                           |                                                                                                                    |
 | marks[0].type       | "line"                                                                                                                               | There are 2 sets of marks for each AE: a line (showing duration) and circles (showing start and stop date)         |
 | marks[0].per        | _See details_                                                                                                                        | Synced to the current values of [`settings.id_col`, `settings.seq_col`] to give one line per unique AE             |
