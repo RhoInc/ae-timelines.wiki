@@ -14,15 +14,15 @@ Several custom settings that are not available in the base Webcharts library hav
 | color         | label         | Legend label                          | 'Severity/Intensity'                      | Y         |
 | color         | values        | Legend order                          | ['MILD','MODERATE','SEVERE']              | N         |
 | highlight     |               | Mark highlighting settings            | object                                    | N         |
-| highlight     | value_col     | Flag column                           | AESER                                     | Y-*       |
-| highlight     | label         | Flag column label                     | 'Serious Event'                           | Y-*       |
-| highlight     | value         | Flag column value                     | Y                                         | Y-*       |
+| highlight     | value_col     | Flag column                           | AESER                                     | Y*       |
+| highlight     | label         | Flag column label                     | 'Serious Event'                           | Y*       |
+| highlight     | value         | Flag column value                     | Y                                         | Y*       |
 | highlight     | detail_col    | Detail column                         | No default                                | N         |
-| filters       |               | Filters (array of objects-**)          | AESER, AESEV, USUBJID                     | N         |
-| details       |               | Details (array of objects-**)          | AESEQ, ASTDY, AENDY, AETERM, AESEV, AESER | N         |
+| filters       |               | Filters (array of objects**)          | AESER, AESEV, USUBJID                     | N         |
+| details       |               | Details (array of objects**)          | AESEQ, ASTDY, AENDY, AETERM, AESEV, AESER | N         |
 | custom_marks  |               | Webcharts marks (array of objects)    | No default                                | N         |
--* Required if `highlight` object is specified.
--** Objects have two properties: `{value_col: '<column name>', label: '<column label>'}`.
+[* ] Required if `highlight` object is specified.
+[**] Objects have two properties: `{value_col: '<column name>', label: '<column label>'}`.
 
 ## Overview Chart - Webcharts Settings 
 
