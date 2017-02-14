@@ -1,6 +1,16 @@
 #Overview
 ae-timelines is a JavaScript library, built using Webcharts ([1](https://github.com/RhoInc/Webcharts), [2](https://github.com/RhoInc/webcharts-wrapper-boilerplate)), that creates an interactive timeline showing when participants experienced Adverse Events in a clinical trial. The chart uses the [AdAM Adverse Event](http://www.cdisc.org/system/files/all/standard_category/application/pdf/adam_ae_final_v1.pdf) data standard by default, but can be customized to use any data set that is one record per adverse event. Full details about chart configuration are [here](Configuration).
-
+Users can:
+* See the AE timeline for an overview of adverse events
+* See the number and percentage of participants displayed in the current view (updates with each user interaction)
+* Change the input on the serious event filter, and see an updated chart
+* Change the input on the severity/intensity filter, and see an updated chart
+* Change the input on the subject identifier filter, and see an updated chart
+* Sort subject IDs by the earliest occurring event or alphabetical/descending order, and see an updated chart
+* Display metadata when hovering over a bar
+* Click a participant to see a detailed view of their adverse events and the underlying data
+* Navigate from the detailed view back to the main page
+* Filter the histogram for selected criteria, and see an updated chart (optional)
 
 #Typical Usage
 A typical chart created with ae-timelines looks like this when it is first loaded: 
