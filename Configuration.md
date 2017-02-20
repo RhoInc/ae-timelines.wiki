@@ -224,7 +224,7 @@ array of [Webcharts mark objects](https://github.com/RhoInc/Webcharts/wiki/Chart
 Many Webcharts appearance settings are set by default in the [defaultSettings.js file](https://github.com/RhoInc/ae-timelines/blob/master/src/default-settings.js). Defaults are as follows, and can be overwritten by the user: 
 
 ```javascript
-  //Standard webcharts settings
+  //Standard Webcharts settings
     ,x: {column: 'wc_value'
         ,type: 'linear'
         ,label: null}
