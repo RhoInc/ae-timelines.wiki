@@ -1,5 +1,5 @@
 # Data Guidelines
-AE Timelines is initialized with JSON data files that match the format created by [d3.csv()](https://github.com/mbostock/d3/wiki/CSV). The chart expects an [ADaM-esque data structure](https://www.cdisc.org/system/files/members/standard/foundational/adam/ADaM_OCCDS_v1.0.pdf) by default, but can be customized to work with any dataset that contains one row per participant per event and includes the required columns specified below.
+AE Timelines is initialized with JSON data files that match the format created by [d3.csv()](https://github.com/d3/d3-3.x-api-reference/blob/master/CSV.md). The chart expects an [ADaM data structure](https://www.cdisc.org/system/files/members/standard/foundational/adam/ADaM_OCCDS_v1.0.pdf) by default, but can be customized to work with any dataset that contains one row per participant per event and includes the required columns specified below.
 
 # Data Specification for Default Chart
 The following columns are expected in a data file used to create an instance of AE Timelines.
