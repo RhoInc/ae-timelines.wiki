@@ -243,7 +243,7 @@ Many Webcharts appearance settings are set by default in the [defaultSettings.js
                 ,'stroke-opacity': .5}}
         ,
             {type: 'circle'
-            ,per: null // set to [settings.id_col, settings.seq_col]
+            ,per: null // set to [settings.id_col, settings.seq_col, 'wc_value']
             ,tooltip: null // set with settings.term_col, settings.stdy_col, and settings.endy_col
             ,attributes:
                 {'fill-opacity': .5
@@ -257,30 +257,4 @@ Many Webcharts appearance settings are set by default in the [defaultSettings.js
     ,range_band: 15
     ,margin: {top: 50} // for second x-axis
     ,resizable: true
-
-    x:{
-        'column':null, // set using config.value_col
-        'label':null, // set using config.start_value
-        'type':'linear',
-        'bin':25,
-        'behavior':'flex',
-        'format':'.1f'
-    },
-    y:{
-        'label':'# of Observations',
-        'type':'linear',
-        'behavior': 'flex',
-        'column':'',
-        'domain':[0,null]
-    },
-    marks:[
-        {
-            'per':[], // set using config.value_col
-            'type':'bar',
-            'summarizeY':'count',
-            'summarizeX':'mean',
-            'attributes':{'fill-opacity':0.75}
-        }
-    ],
-    aspect: 3
 ```
