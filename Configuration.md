@@ -224,10 +224,11 @@ array of [Webcharts mark objects](https://github.com/RhoInc/Webcharts/wiki/Chart
 Many Webcharts appearance settings are set by default in the [defaultSettings.js file](https://github.com/RhoInc/ae-timelines/blob/master/src/default-settings.js). Defaults are as follows, and can be overwritten by the user: 
 
 ```javascript
-  //Standard webcharts settings    ,x: {column: 'wc_value'
+  //Standard webcharts settings
+    ,x: {column: 'wc_value'
         ,type: 'linear'
         ,label: null}
-    ,y: {column: null // set in syncSettings()
+    ,y: {column: null // set to config.id_col
         ,type: 'ordinal'
         ,label: ''
         ,sort: 'earliest'
@@ -235,15 +236,15 @@ Many Webcharts appearance settings are set by default in the [defaultSettings.js
     ,marks: 
         [
             {type: 'line'
-            ,per: null // set in syncSettings()
-            ,tooltip: null // set in syncSettings()
+            ,per: null // set to [settings.id_col, settings.seq_col]
+            ,tooltip: null // set with settings.term_col, settings.stdy_col, and settings.endy_col
             ,attributes:
                 {'stroke-width': 5
                 ,'stroke-opacity': .5}}
         ,
             {type: 'circle'
-            ,per: null // set in syncSettings()
-            ,tooltip: null // set in syncSettings()
+            ,per: null // set to [settings.id_col, settings.seq_col]
+            ,tooltip: null // set with settings.term_col, settings.stdy_col, and settings.endy_col
             ,attributes:
                 {'fill-opacity': .5
                 ,'stroke-opacity': .5}}
