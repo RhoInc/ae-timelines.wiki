@@ -11,7 +11,7 @@ Users can:
 * Display metadata when hovering over a bar
 * Click a participant to see a detailed view of their adverse events and the underlying data
 * Navigate from the detailed view back to the main page
-* Filter the histogram for selected criteria, and see an updated chart (optional)
+* Filter the AE Timelines for selected criteria, and see an updated chart (optional)
 
 #Typical Usage
 A typical chart created with ae-timelines looks like this when it is first loaded: 
