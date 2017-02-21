@@ -57,5 +57,4 @@ Click [here](https://bl.ocks.org/jwildfire/raw/9865b8e7761f28a8a1557622d93ffbde/
 
 #Examples
 
-- [Timeline using Sample Data](https://bl.ocks.org/jwildfire/raw/9865b8e7761f28a8a1557622d93ffbde/)
-- [Timeline for ChartFoundry using React.js](https://bl.ocks.org/jwildfire/72a571f9296d188e16543c6484a4d76d)
+- [Timeline using default settings](https://rhoinc.github.io/viz-library/examples/0008-safetyExplorer-default/ae-timelines/)
