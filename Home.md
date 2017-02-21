@@ -53,7 +53,7 @@ d3.csv(dataFile, function (data){
 });
 ```
 
-Click [here](https://bl.ocks.org/jwildfire/raw/9865b8e7761f28a8a1557622d93ffbde/) to open an interactive version of the chart shown above. 
+Click [here](https://rhoinc.github.io/viz-library/examples/0008-safetyExplorer-default/ae-timelines/) to open an interactive AE Timeline. 
 
 #Examples
 
