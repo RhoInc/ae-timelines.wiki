@@ -1,8 +1,8 @@
 # User Requirements
-Users can interest with an AE timeline in the following ways:
+Users can interact with an AE timeline in the following ways:
 
 ## Filter by Serious Event
-This drop-down menu is used to filter serious events in the data set. The default is set to include all events, but can be manipulated to include events that are only marked as serious or events that are only marked as non-serious. An open-ended black circle marks serious events so can be viewed in the timeline at a glance.
+This drop-down menu is used to filter serious events in the data set. The default is set to include all events, but can be manipulated to include events that are only marked as serious or events that are only marked as non-serious. An open-ended black circle marks serious events so they can be viewed in the timeline at a glance.
 	
 ## Filter by Severity/Intensity
 This drop-down menu displays a listing of the adverse event severity levels in the data set. The default is to display all severity levels. The current severity levels captured are mild, moderate, and sever, which are color coded and displayed in a legend above the timeline. 
