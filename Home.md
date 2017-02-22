@@ -40,16 +40,18 @@ The chart can be configured to facilitate non-standard data formats and to alter
            {value_col: 'ARM', label: 'Arm'}],
         details: [
            {value_col: 'INVID', label: 'Site'},
-           {value_col: 'AGE', label: 'Age'}],
+           {value_col: 'AGE', label: 'Age'},
+           {value_col: 'AEDECOD', label: 'Dictionary-Derived Term'},
+           {value_col: 'AEBODSYS', label: 'Body System or Organ Class'}],
         };
 
-    d3.csv('ADAE.csv', function(data) {
+    d3.csv('AE.csv', function(data) {
         aeTimelines('body', settings).init(data);
     });
 
 ```
 
-Click [here](https://rhoinc.github.io/viz-library/examples/0008-safetyExplorer-default/ae-timelines/) to open an interactive AE Timeline. 
+Click [here](https://rhoinc.github.io/viz-library/examples/0008-safetyExplorer-default/ae-timelines/) to open an interactive AE Timeline.
 
 # Examples
 
