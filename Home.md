@@ -14,7 +14,7 @@ Clicking on the y-axis tick labels opens an adverse event-level participant view
 
 # Typical Usage
 
-Provided the input data matches the AdAM standard, the code to initialize the chart looks like this: 
+Provided the input data matches the ADaM standard, the code to initialize the chart looks like this: 
 
 ```javascript
 
