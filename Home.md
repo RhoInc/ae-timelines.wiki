@@ -37,9 +37,9 @@ The chart can be configured to facilitate non-standard data formats and to alter
         filters: [
            {value_col: 'SEX', label: 'Sex'},
            {value_col: 'RACE', label: 'Race'},
-           {value_col: 'ARM', label: 'Arm'}],
+           {value_col: 'ARM', label: 'Description of Planned Arm'}],
         details: [
-           {value_col: 'INVID', label: 'Site'},
+           {value_col: 'INVID', label: 'Investigator Identifier'},
            {value_col: 'AGE', label: 'Age'},
            {value_col: 'AEDECOD', label: 'Dictionary-Derived Term'},
            {value_col: 'AEBODSYS', label: 'Body System or Organ Class'}],
