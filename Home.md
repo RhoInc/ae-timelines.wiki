@@ -1,60 +1,56 @@
-#Overview
-ae-timelines is a JavaScript library, built using Webcharts ([1](https://github.com/RhoInc/Webcharts), [2](https://github.com/RhoInc/webcharts-wrapper-boilerplate)), that creates an interactive timeline showing when participants experienced Adverse Events in a clinical trial. The chart uses the [AdAM Adverse Event](http://www.cdisc.org/system/files/all/standard_category/application/pdf/adam_ae_final_v1.pdf) data standard by default, but can be customized to use any data set that is one record per adverse event. Full details about chart configuration are [here](Configuration).
+# Overview
+ae-timelines is a JavaScript library built using Webcharts ([1](https://github.com/RhoInc/Webcharts), [2](https://github.com/RhoInc/webcharts-wrapper-boilerplate)) that creates an adverse event timeline for each participant in a clinical trial.
+Users can filter and sort the timelines and drill down to each participant; the full functionality is described [here](https://github.com/RhoInc/ae-timelines/wiki/User-Requirements).
+The library expects an [ADaM data structure](https://www.cdisc.org/system/files/members/standard/foundational/adam/ADaM_OCCDS_v1.0.pdf) by default but can be customized to use any dataset that is one record per adverse event.
+Full details about chart configuration are [here](Configuration).
 
-Users can:
-* See the AE timeline for an overview of adverse events
-* See the number and percentage of participants displayed in the current view (updates with each user interaction)
-* Change the input on the serious event filter, and see an updated chart
-* Change the input on the severity/intensity filter, and see an updated chart
-* Change the input on the subject identifier filter, and see an updated chart
-* Sort subject IDs by the earliest occurring event or alphabetical/descending order, and see an updated chart
-* Display metadata when hovering over a bar
-* Click a participant to see a detailed view of their adverse events and the underlying data
-* Navigate from the detailed view back to the main page
-* Filter the AE Timelines for selected criteria, and see an updated chart (optional)
-
-#Typical Usage
-A typical chart created with ae-timelines looks like this when it is first loaded: 
+A typical chart created with ae-timelines looks like this:
 
 ![Summary View](https://github.com/RhoInc/ae-timelines/wiki/img/summary.png)
 
-Clicking on an individual participant id (a label on the y-axis) opens a participant view like this: 
+Clicking on the y-axis tick labels opens an adverse event-level participant view like this: 
+
 ![Detail View](https://github.com/RhoInc/ae-timelines/wiki/img/detail.png)
 
-Assuming the data matches the AdAM standard, the code to initialize the chart looks like this: 
+# Typical Usage
+
+Provided the input data matches the AdAM standard, the code to initialize the chart looks like this: 
 
 ```javascript
 
-var div = 'body';
-var dataFile = 'ae_explorer.csv';
-d3.csv(dataFile, function (data){
-  var plot = aeTimelines(div, {}).init(data);
-});
+    d3.csv('ADAE.csv', function(data) {
+        aeTimelines('body', {}).init(data);
+    });
+
 ```
 
-Many configurable settings are provide to facilitate different data formats and display customizations. Just provide a custom settings to overwrite the defaults, like this: 
+The chart can be configured to facilitate non-standard data formats and to alter the chart itself. Overwrite the defaults with a custom settings object like so:
+
 ```javascript
 
-var settings = {
-  legend: {
-    order: ['MILD', 'MODERATE', 'SEVERE', 'NA'], //some severity marked as "NA"
-    location:"right"
-  },
-  colors: ['green', '#ffff33', 'red', '#444'], //custom colors to handle NA
-  stdy_col: 'AESTDY', //Overwrites default AdAM value
-  endy_col: 'AEENDY', //Overwrites default AdAM value
-  date_format:"%Y-%m-%d" //Overwrites default value
-};
+    let settings = {
+        stdy_col: 'AESTDY',
+        endy_col: 'AEENDY',
+        color: {
+           value_col: 'AEREL',
+           label: 'Relationship'},
+        filters: [
+           {value_col: 'SEX', label: 'Sex'},
+           {value_col: 'RACE', label: 'Race'},
+           {value_col: 'ARM', label: 'Arm'}],
+        details: [
+           {value_col: 'INVID', label: 'Site'},
+           {value_col: 'AGE', label: 'Age'}],
+        };
 
-var div = 'body';
-var dataFile = 'ae_explorer.csv';
-d3.csv(dataFile, function (data){
-  var plot = aeTimelines(div, settings).init(data);
-});
+    d3.csv('ADAE.csv', function(data) {
+        aeTimelines('body', settings).init(data);
+    });
+
 ```
 
 Click [here](https://rhoinc.github.io/viz-library/examples/0008-safetyExplorer-default/ae-timelines/) to open an interactive AE Timeline. 
 
-#Examples
+# Examples
 
 - [Timeline using default settings](https://rhoinc.github.io/viz-library/examples/0008-safetyExplorer-default/ae-timelines/)
