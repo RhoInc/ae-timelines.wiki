@@ -13,7 +13,7 @@ The following columns are expected in a data file used to create an instance of 
 | stdy_col            | Analysis Start Relative Day | ASTDY   | Y         |
 | endy_col            | Analysis End Relative Day   | AENDY   | Y         |
 | term_col            | Reported Term               | AETERM  | Y         |
-| color.value_col     | Severity/Intensity          | AESEV   | Y*        |
+| color.value_col     | Severity/Intensity          | AESEV   | Y**_*_**  |
 | highlight.value_col | Serious Event               | AESER   |           |
 **_*_** a coloring variable of some sort is required but it does not have to be AESEV
 
