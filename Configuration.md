@@ -146,6 +146,7 @@ legend label
 `string`
 
 value of `highlight.value_col` which designates events to highlight
+
 **default:** `'Y'`
 
 
