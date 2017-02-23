@@ -7,7 +7,7 @@ AE Timelines is initialized with JSON data files that match the format created b
 The following columns are expected in a data file used to create an instance of AE Timelines.
 
 | Settings Variable   | Description                 | Default | Required? |
-|---------------------|-----------------------------|---------|-----------|
+|:--------------------|:----------------------------|:--------|:----------|
 | id_col              | Unique Subject Identifier   | USUBJID | Y         |
 | seq_col             | Sequence Number             | AESEQ   | Y         |
 | stdy_col            | Analysis Start Relative Day | ASTDY   | Y         |
