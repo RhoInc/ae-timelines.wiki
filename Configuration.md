@@ -8,6 +8,12 @@ In addition to the standard Webcharts settings several custom settings not avail
 These custom settings are described in detail below.
 All defaults can be overwritten by users.
 
+
+
+
+
+
+
 # config
 `object`
 
@@ -227,6 +233,12 @@ details table column header
 array of [Webcharts mark objects](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration#configmarks) to be plotted along with the default AE Timelines marks
 
 **default:** `null`
+
+
+
+
+
+
 
 # Webcharts Settings
 
