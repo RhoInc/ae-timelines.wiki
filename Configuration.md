@@ -13,6 +13,10 @@ All defaults can be overwritten by users.
 
 an object whose properties describe the chart in its entirety, including axes, labels, marks to be drawn, etc
 
+
+
+
+
 ## config.id_col
 `string`
 
