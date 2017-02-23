@@ -15,7 +15,7 @@ The following columns are expected in a data file used to create an instance of 
 | term_col            | Reported Term               | AETERM  | Y         |
 | color.value_col     | Severity/Intensity          | AESEV   | Y*        |
 | highlight.value_col | Serious Event               | AESER   |           |
-**\* ** a coloring variable of some sort is required but it does not have to be AESEV
+**_*_** a coloring variable of some sort is required but it does not have to be AESEV
 
 No customization is needed to initialize a chart when the `data` object contains all default variables above.
 Just pass an empty object (`{}`) for `settings` and initialize the chart like so: `aeTimelines('body', {}).init(data)`.
