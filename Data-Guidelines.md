@@ -91,10 +91,5 @@ The following data specs and chart settings can be used to create a chart with s
             ,   {value_col: 'RACE', label: 'Race'}
             ,   {value_col: 'QUERYFL', label: 'Has query?'}
 
-            ]
-
-        ,details:
-            [
-                {value_col: 'RACE', label: 'Race'}
             ]};
 ```
