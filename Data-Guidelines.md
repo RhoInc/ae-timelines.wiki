@@ -96,4 +96,5 @@ The following data specs and chart settings can be used to create a chart with s
         ,details:
             [
                 {value_col: 'RACE', label: 'Race'}
-            ]};```
+            ]};
+```
