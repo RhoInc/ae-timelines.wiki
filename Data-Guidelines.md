@@ -4,7 +4,8 @@ AE Timelines are initialized using JSON data files that match the format created
 
 # Default Chart
 
-The following columns are expected in a data file used to create an instance of AE Timelines.
+The following columns are expected in a data file used to create an instance of AE Timelines. An example chart using this configuration is found [here](https://rhoinc.github.io/viz-library/examples/0008-safetyExplorer-default/ae-timelines/).
+
 
 ## Data Specification
 | Settings Variable   | Description                 | Default | Required? |
@@ -23,7 +24,7 @@ No customization is needed to initialize a chart when the `data` object contains
 Just pass an empty object (`{}`) for `settings` and initialize the chart like so: `aeTimelines('body', {}).init(data)`.
 
 # Customized Chart with Queries
-The following data specs and chart settings can be used to create a chart with several custom filters, including Sex, Race and Query Status. The chart also highlights severe AEs and events under query. 
+The following data specs and chart settings can be used to create a chart with several custom filters, including Sex, Race and Query Status. The chart also highlights severe AEs and events under query. An example chart using this configuration is found [here](https://rhoinc.github.io/viz-library/examples/0011-safetyExplorer-queries/ae-timelines/).
 
 ## Data Specification
 | Settings Variable   | Description                 | Default | Required? |
