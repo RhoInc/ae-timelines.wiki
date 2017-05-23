@@ -34,7 +34,7 @@ The following data specs and chart settings can be used to create a chart with s
 | stdy_col            | Analysis Start Relative Day | ASTDY   | Y         |
 | endy_col            | Analysis End Relative Day   | AENDY   | Y         |
 | term_col            | Reported Term               | AETERM  | Y         |
-| color.value_col     | Severity/Intensity          | AESEV   | Y**_*_**  |
+| color.value_col     | Severity/Intensity          | AESEV   | Y **_*_** |
 | highlight.value_col | Serious Event               | AESER   |           |
 | filter              | AE Seriousness              | AESER   | Y         |
 | filter              | AE Severity                 | AESEV   | Y         |
