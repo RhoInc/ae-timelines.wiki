@@ -1,4 +1,4 @@
-# User Requirements
+# Technical Documentation
 Users can interact with an AE timeline in the following ways:
 
 ## Filter by Serious Event
