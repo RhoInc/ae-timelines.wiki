@@ -1,4 +1,4 @@
-# Overview
+# AE-Timelines Wiki
 ae-timelines is a JavaScript library built using Webcharts ([1](https://github.com/RhoInc/Webcharts), [2](https://github.com/RhoInc/webcharts-wrapper-boilerplate)) that creates an adverse event timeline for each participant in a clinical trial. A typical chart created with ae-timelines looks like this:
 
 ![Summary View](https://github.com/RhoInc/ae-timelines/wiki/img/summary.png)
