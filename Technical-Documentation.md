@@ -27,3 +27,18 @@ Clicking on the Subject ID seen to the left of the bar will load a more detailed
 	
 ## Return to the AE Timelines
 The Back button is only visible if users have clicked on the detailed view for a given participant. Clicking on this button returns users to the default AE Timelines view.
+
+# Regression Tests
+- Confirm that selecting a filter manipulates the visible events 
+- Confirm that selecting a filter changes the ratio and percentage of affected participants
+- Confirm that sorting subject IDs changes the order of the results as expected
+- Confirm that hovering over event lines shows adverse event information (reported term, start day, stop day) for a participant
+- Confirm that the date of an adverse event doesn't end in a circle
+- Confirm that a serious AE is notated by a different mark than a normal AE
+- Confirm that plot points marked as queried appear as a different color than other plot points and when clicked, display a message detailing the event and query
+- Confirm that clicking on a participant ID takes the user to the detail view
+- Confirm that Search works to filter the data displayed in the listing
+- Confirm that Sort works in the listing by clicking on column headers
+- Confirm that you can export the displayed data to a csv via via the Export: CSV button
+- Confirm data listing resets when a new filter is applied
+- Confirm that clicking the Back button takes the user to the timelines chart screen
