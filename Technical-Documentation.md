@@ -40,5 +40,4 @@ The Back button is only visible if users have clicked on the detailed view for a
 - Confirm that Search works to filter the data displayed in the listing
 - Confirm that Sort works in the listing by clicking on column headers
 - Confirm that you can export the displayed data to a csv via via the Export: CSV button
-- Confirm data listing resets when a new filter is applied
 - Confirm that clicking the Back button takes the user to the timelines chart screen
