@@ -41,3 +41,4 @@ The Back button is only visible if users have clicked on the detailed view for a
 - Confirm that Sort works in the listing by clicking on column headers
 - Confirm that you can export the displayed data to a csv via via the Export: CSV button
 - Confirm that clicking the Back button takes the user to the timelines chart screen
+- Confirm that the population annotation (n of N participants...) is italicized.
