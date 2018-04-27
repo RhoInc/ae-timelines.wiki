@@ -1,281 +1,274 @@
-# Overview
+The most straightforward way to customize the AE Timelines is by using a configuration object whose properties describe the behavior and appearance of the chart. Since the AE Timelines is a Webcharts `chart` object, many default Webcharts settings are set in the [defaultSettings.js file](https://github.com/RhoInc/ae-timelines/blob/master/src/defaultSettings.js) as [described below](#Webcharts-Settings). Refer to the [Webcharts documentation](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration) for more details on these settings.
 
-The most straightforward way to customize the AE Timelines is by using a configuration object whose properties describe the behavior and appearance of the chart.
-Since the AE Timelines is a Webcharts `chart` object, many default Webcharts settings are set in the [defaultSettings.js file](https://github.com/RhoInc/ae-timelines/blob/master/src/defaultSettings.js) as [described below](#Webcharts-Settings).
-Refer to the [Webcharts documentation](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration) for more details on these settings. 
+In addition to the standard Webcharts settings several custom settings not available in the base Webcharts library have been added to the AE Timelines to facilitate data mapping and other custom functionality. These custom settings are described in detail below. All defaults can be overwritten by users.
 
-In addition to the standard Webcharts settings several custom settings not available in the base Webcharts library have been added to the AE Timelines to facilitate data mapping and other custom functionality.
-These custom settings are described in detail below.
-All defaults can be overwritten by users.
+# Renderer-specific settings
+The sections below describe each ae-timelines setting as of version 2.1.0.
+
+## settings.id_col
+`string`
+
+unique identifier variable name
+
+**default:** `"USUBJID"`
 
 
 
+## settings.seq_col
+`string`
+
+event sequence number variable name
+
+**default:** `"AESEQ"`
 
 
 
+## settings.stdy_col
+`string`
 
-# config
+event start day variable name
+
+**default:** `"ASTDY"`
+
+
+
+## settings.endy_col
+`string`
+
+event end day variable name
+
+**default:** `"AENDY"`
+
+
+
+## settings.term_col
+`string`
+
+verbatim adverse event text variable name
+
+**default:** `"AETERM"`
+
+
+
+## settings.color
 `object`
 
-an object whose properties describe the chart in its entirety, including axes, labels, marks to be drawn, etc
+an object that defines the event color stratification variable, its label, its levels, and their corresponding colors
 
-
-
-
-
-## config.id_col
+### settings.color.value_col
 `string`
 
-field in the `data` object containing the unique ID for the participant
+color stratification variable name, usually set to event severity
 
-**default:** `'USUBJID'`
+**default:** `"AESEV"`
 
-
-
-
-
-## config.seq_col
+### settings.color.label
 `string`
 
-field in the `data` object containing the unique sequence number of the adverse event within all the scope of a single participant's events
+color stratification variable label
 
-**default:** `'AESEQ'`
+**default:** `"Severity/Intensity"`
 
+### settings.color.values
+`array`
 
+an array of stratification values
 
+**default:** 
+```
+[
+  "MILD",
+  "MODERATE",
+  "SEVERE"
+]
+```
 
+### settings.color.colors
+`array`
 
-## config.stdy_col
-`string`
+an array of stratification colors
 
-field in the `data` object containing the start day of the adverse event
-
-**default:** `'ASTDY'`
-
-
-
-
-
-## config.endy_col
-`string`
-
-field in the `data` object containing the end day of the adverse event
-
-**default:** `'AENDY'`
-
-
-
-
-
-## config.term_col
-`string`
-
-field in the `data` object containing the reported term of the adverse event
-
-**default:** `'AETERM'`
-
-
-
+**default:** 
+```
+[
+  "#66bd63",
+  "#fdae61",
+  "#d73027",
+  "#377eb8",
+  "#984ea3",
+  "#ff7f00",
+  "#a65628",
+  "#f781bf",
+  "#999999"
+]
+```
 
 
-## config.color:
+
+## settings.highlight
 `object`
 
-an object which specifies a field with which to color each adverse event, a label for the field, the field's distinct values, and the colors to use
+an object that defines what events to highlight and how to highlight them
 
-
-
-### color.value_col
+### settings.highlight.value_col
 `string`
 
-field in the `data` object whose distinct values define a color scale
+event highlighting variable name
 
-**default:** `AESEV`
+**default:** `"AESER"`
 
-
-
-### color.label
+### settings.highlight.label
 `string`
 
-legend label
+a description of the highlighted event
 
-**default:** `'Severity/Intensity'`
+**default:** `"Serious Event"`
 
+### settings.highlight.value
+`string`
 
+value of `highlight.value_col` that identifies events to highlight
 
-### color.values
-`array`
+**default:** `"Y"`
 
-array of distinct values of `color.value_col`
+### settings.highlight.detail_col
+`string`
 
-**default:** `['MILD', 'MODERATE', 'SEVERE']`
+detail of highlighted event variable name
 
+**default:** none
 
-
-### color.colors
-`array`
-
-array of colors corresponding to `color.values`
-
-**default:** `['#66bd63', '#fdae61', '#d73027']`
-
-
-
-
-
-## config.highlight:
+### settings.highlight.attributes
 `object`
 
-an object which specifies a field with which to highlight certain adverse events, a label for the field, the value which designates events to highlight, a field which describes the event in more detail, and an object of attributes which describe the highlighted marks
+an object of attributes that define highlighted marks
 
 
 
-### highlight.value_col
+
+
+## settings.filters
+`array`
+
+an array of filter variables and associated metadata
+
+**default:** none
+
+### settings.filters[].value_col
 `string`
 
-field in the `data` object with which to identify certain adverse events
+the name of the filter variable
 
-**default:** `'AESER'`
+**default:** none
 
-
-
-### highlight.label
+### settings.filters[].label
 `string`
 
-legend label
+a description of the filter variable
 
-**default:** `'Serious Event'`
+**default:** none
 
 
 
-### highlight.value
+## settings.details
+`array`
+
+an array of detail listing variables and associated metadata
+
+**default:** none
+
+### settings.details[].value_col
 `string`
 
-value of `highlight.value_col` which designates events to highlight
+the name of the detail variable
 
-**default:** `'Y'`
+**default:** none
 
-
-
-### highlight.detail_col
+### settings.details[].label
 `string`
 
-field in the `data` object which describes event in more detail
+a description of the detail variable
 
-**default:** `null`
+**default:** none
 
 
 
-### highlight.attributes:
+## settings.custom_marks
+`array`
+
+an array of custom Webcharts marks
+
+**default:** none
+
+### settings.custom_marks[].type
+`string`
+
+a Webcharts mark type: point, bar, line, or text
+
+**default:** none
+
+### settings.custom_marks[].per
+`array`
+
+an array of variables for each value combination of which a mark is drawn
+
+**default:** none
+
+### settings.custom_marks[].tooltip
+`string`
+
+the tooltip of the custom mark
+
+**default:** none
+
+### settings.custom_marks[].attributes
 `object`
 
-object which defines attributes of highlighted events
-
-**default:** `{'stroke': 'black', 'stroke-width': '2', 'fill': 'none'}
+the attributes of the custom mark
 
 
 
+# Webcharts settings
+The object below contains each Webcharts setting as of version 2.1.0.
 
-
-## config.filters
-`array`
-
-array of objects defining categorical data filters to be included with the timelines
-
-**default:** `null`
-
-
-
-### filters[].value_col
-`string`
-
-field in the `data` object on which to filter; each value appears as a selection in the dropdown
-
-
-
-### filters[].label
-`string`
-
-filter label
-
-
-
-
-
-## config.details
-`array`
-
-array of objects specifying which field will appear in the details table
-
-**default:** `null`
-
-
-
-### details[].value_col
-`string`
-
-field in the `data` object to be shown in the details table
-
-
-
-### details[].label
-`string`
-
-details table column header
-
-
-
-
-
-## config.custom_marks
-`array`
-
-array of [Webcharts mark objects](https://github.com/RhoInc/Webcharts/wiki/Chart-Configuration#configmarks) to be plotted along with the default AE Timelines marks
-
-**default:** `null`
-
-
-
-
-
-
-
-# Webcharts Settings
-
-Many Webcharts appearance settings are set by default in the [defaultSettings.js file](https://github.com/RhoInc/ae-timelines/blob/master/src/defaultSettings.js). Defaults are as follows, and can be overwritten by the user: 
-
-```javascript
-  //Standard Webcharts settings
-    ,x: {column: 'wc_value'
-        ,type: 'linear'
-        ,label: null}
-    ,y: {column: null // set to config.id_col
-        ,type: 'ordinal'
-        ,label: ''
-        ,sort: 'earliest'
-        ,behavior: 'flex'}
-    ,marks: 
-        [
-            {type: 'line'
-            ,per: null // set to [settings.id_col, settings.seq_col]
-            ,tooltip: null // set with settings.term_col, settings.stdy_col, and settings.endy_col
-            ,attributes:
-                {'stroke-width': 5
-                ,'stroke-opacity': .5}}
-        ,
-            {type: 'circle'
-            ,per: null // set to [settings.id_col, settings.seq_col, 'wc_value']
-            ,tooltip: null // set with settings.term_col, settings.stdy_col, and settings.endy_col
-            ,attributes:
-                {'fill-opacity': .5
-                ,'stroke-opacity': .5}}
-        ]
-    ,legend:
-        {location: 'top'}
-    ,y_behavior: 'flex'
-    ,gridlines: 'y'
-    ,no_text_size: false
-    ,range_band: 15
-    ,margin: {top: 50} // for second x-axis
-    ,resizable: true
+```
+{
+    x: {
+        column: 'wc_value',
+        type: 'linear',
+        label: null
+    },
+    y: {
+        column: null, // set in syncSettings()
+        type: 'ordinal',
+        label: '',
+        sort: 'earliest',
+        behavior: 'flex'
+    },
+    marks: [
+        {
+            type: 'line',
+            per: null, // set in syncSettings()
+            tooltip: null, // set in syncSettings()
+            attributes: {
+                'stroke-width': 5,
+                'stroke-opacity': 0.5
+            }
+        },
+        {
+            type: 'circle',
+            per: null, // set in syncSettings()
+            tooltip: null, // set in syncSettings()
+            attributes: {
+                'fill-opacity': 0.5,
+                'stroke-opacity': 0.5
+            }
+        }
+    ],
+    legend: { location: 'top' },
+    gridlines: 'y',
+    range_band: 15,
+    margin: { top: 50 }, // for second x-axis
+    resizable: true
+}
 ```
