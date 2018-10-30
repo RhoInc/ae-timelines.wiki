@@ -77,7 +77,7 @@ The following data specs and chart settings can be used to create a chart with s
                     {'fill-opacity': .5
                     ,'fill': 'None'
                     ,'stroke': 'Red'}
-                ,values: {"AESER": 'Y' ,"wc_category":"ASTDY"}}
+                ,values: {"AESER": ['Y'] ,"wc_category":["ASTDY"]}}
             ]
         ,filters:
             [   {value_col: 'AESER', label: 'Serious Event'}
